@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mdahsanullah2512-cloud.github.io/madrasatul-madinah-al-arabiyyah/sitemap.xml
